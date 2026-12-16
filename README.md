@@ -9,10 +9,10 @@
 [![Backend: Zero Server](https://img.shields.io/badge/Backend-Zero%20Server%20%7C%20Static-8b5cf6?style=for-the-badge)](https://github.com/parthmishra9942/voicecart)
 [![Multilingual: EN ES FR HI](https://img.shields.io/badge/Langs-EN%20%7C%20ES%20%7C%20FR%20%7C%20HI-f59e0b?style=for-the-badge)](https://github.com/parthmishra9942/voicecart)
 
-<h3>Privacy-First, On-Device Voice Shopping Assistant & Intelligent Recommendation Engine</h3>
+<h3>Voice Shopping Assistant with In-Browser NLU & Intelligent Recommendation Engine</h3>
 
 <p align="center">
-  <b>No raw audio uploaded to the cloud. Real explainable rule-based NLU. 3 data-driven recommendation engines. Complete offline PWA.</b>
+  <b>Speech-to-text uses the browser's Web Speech API. Real explainable rule-based NLU. 3 data-driven recommendation engines. Complete offline PWA.</b>
 </p>
 
 </div>
