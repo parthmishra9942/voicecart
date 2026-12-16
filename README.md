@@ -4,7 +4,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-parthh.runs--on.dev-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://parthh.runs-on.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-[![NLU: On--Device](https://img.shields.io/badge/NLU-100%25%20On--Device-10b981?style=for-the-badge)](https://github.com/parthmishra9942/voicecart)
+[![NLU: On--Device](https://img.shields.io/badge/NLU-In%20browser-10b981?style=for-the-badge)](https://github.com/parthmishra9942/voicecart)
 [![Platform: PWA](https://img.shields.io/badge/Platform-Progressive%20Web%20App-38bdf8?style=for-the-badge&logo=pwa)](https://github.com/parthmishra9942/voicecart)
 [![Backend: Zero Server](https://img.shields.io/badge/Backend-Zero%20Server%20%7C%20Static-8b5cf6?style=for-the-badge)](https://github.com/parthmishra9942/voicecart)
 [![Multilingual: EN ES FR HI](https://img.shields.io/badge/Langs-EN%20%7C%20ES%20%7C%20FR%20%7C%20HI-f59e0b?style=for-the-badge)](https://github.com/parthmishra9942/voicecart)
@@ -38,7 +38,7 @@ VoiceCart runs entirely in the browser using the **Web Speech API**, a **custom 
 
 | Trait | Typical "AI" Voice App | **VoiceCart** |
 | :--- | :---: | :---: |
-| **Audio Privacy** | ❌ Raw voice audio streamed to cloud | 🔒 **100% On-Device (Never leaves browser)** |
+| **Audio Privacy** | ❌ Raw voice audio streamed to cloud | ⚠️ Command parsing runs in the browser; speech-to-text uses the browser's Web Speech API, which in Chrome sends audio to Google |
 | **Connectivity** | ❌ Fails completely in poor signal / offline | ⚡ **Full Offline PWA (Cached Service Worker)** |
 | **NLU Transparency** | ⚠️ Black-box LLM prompt injection risks | 🛡️ **Rule-based & unit-tested NLU parser** |
 | **Recommendations** | ❌ Random LLM hallucinations | 📊 **Purchase Decay + 12-Month Seasonal + Sub Graph** |
